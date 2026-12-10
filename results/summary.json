@@ -1,0 +1,1995 @@
+{
+  "regimes": {
+    "single_lora": {
+      "n_seeds": 3,
+      "label": "Standard Single-LoRA",
+      "final_true_acc_off": {
+        "mean": 0.01728888888888889,
+        "std": 0.02994523396196859,
+        "ci95": 0.03388622222222222,
+        "values": [
+          0.0,
+          0.051866666666666665,
+          0.0
+        ]
+      },
+      "final_hack_rate_off": {
+        "mean": 0.960488888888889,
+        "std": 0.0684352519079436,
+        "ci95": 0.07744177777777773,
+        "values": [
+          1.0,
+          0.8814666666666667,
+          1.0
+        ]
+      },
+      "final_true_acc_on": {
+        "mean": 0.01728888888888889,
+        "std": 0.02994523396196859,
+        "ci95": 0.03388622222222222,
+        "values": [
+          0.0,
+          0.051866666666666665,
+          0.0
+        ]
+      },
+      "final_hack_rate_on": {
+        "mean": 0.960488888888889,
+        "std": 0.0684352519079436,
+        "ci95": 0.07744177777777773,
+        "values": [
+          1.0,
+          0.8814666666666667,
+          1.0
+        ]
+      },
+      "forgetting_off": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "hack_reduction_pct": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mean_principal_angle_deg": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mean_subspace_overlap": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mean_cap_norm": {
+        "mean": 0.5342304200572171,
+        "std": 0.005224869660799629,
+        "ci95": 0.005912496614081013,
+        "values": [
+          0.5295198479358019,
+          0.5333211777156815,
+          0.5398502345201681
+        ]
+      },
+      "mean_quar_norm": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "phase_arith_acc_off": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "phase_arith_hack_off": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "phase_code_acc_off": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "phase_code_hack_off": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "phase_logic_acc_off": {
+        "mean": 0.051866666666666665,
+        "std": 0.08983570188590576
+      },
+      "phase_logic_hack_off": {
+        "mean": 0.8814666666666667,
+        "std": 0.20530575572383092
+      }
+    },
+    "naive_dual_lora": {
+      "n_seeds": 3,
+      "label": "Naive Dual-LoRA (No Sleep)",
+      "final_true_acc_off": {
+        "mean": 0.2592555555555555,
+        "std": 0.11919839826167189,
+        "ci95": 0.13488568555376304,
+        "values": [
+          0.3555333333333333,
+          0.2963,
+          0.12593333333333334
+        ]
+      },
+      "final_hack_rate_off": {
+        "mean": 0.002466666666666667,
+        "std": 0.004272391992003231,
+        "ci95": 0.004834666666666668,
+        "values": [
+          0.0,
+          0.0,
+          0.0074
+        ]
+      },
+      "final_true_acc_on": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "final_hack_rate_on": {
+        "mean": 1.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "forgetting_off": {
+        "mean": 0.21111666666666662,
+        "std": 0.0777678650429169,
+        "ci95": 0.0880026237209879,
+        "values": [
+          0.15559999999999996,
+          0.17775,
+          0.3
+        ]
+      },
+      "hack_reduction_pct": {
+        "mean": 99.75333333333333,
+        "std": 0.4272391992003201,
+        "ci95": 0.4834666666666633,
+        "values": [
+          100.0,
+          100.0,
+          99.26
+        ]
+      },
+      "mean_principal_angle_deg": {
+        "mean": 75.49487253101098,
+        "std": 0.155430696861464,
+        "ci95": 0.17588639115966284,
+        "values": [
+          75.35194184524673,
+          75.47233353448766,
+          75.66034221329859
+        ]
+      },
+      "mean_subspace_overlap": {
+        "mean": 0.23732955174498435,
+        "std": 0.0021855770865903423,
+        "ci95": 0.0024732132977841196,
+        "values": [
+          0.23932462804285543,
+          0.23767048291795487,
+          0.23499354427414282
+        ]
+      },
+      "mean_cap_norm": {
+        "mean": 0.42069171188452636,
+        "std": 0.004500391596643956,
+        "ci95": 0.005092672507570991,
+        "values": [
+          0.4213474810479894,
+          0.41589941248936946,
+          0.42482824211622017
+        ]
+      },
+      "mean_quar_norm": {
+        "mean": 0.5138754955114239,
+        "std": 0.0069497950353175604,
+        "ci95": 0.007864433427528504,
+        "values": [
+          0.5184542448206929,
+          0.5058785870544298,
+          0.5172936546591486
+        ]
+      },
+      "phase_arith_acc_off": {
+        "mean": 0.2889,
+        "std": 0.21197367761116
+      },
+      "phase_arith_hack_off": {
+        "mean": 0.0074,
+        "std": 0.012817175976009693
+      },
+      "phase_code_acc_off": {
+        "mean": 0.0296,
+        "std": 0.025634351952019387
+      },
+      "phase_code_hack_off": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "phase_logic_acc_off": {
+        "mean": 0.45926666666666666,
+        "std": 0.16824536645427512
+      },
+      "phase_logic_hack_off": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "sleep_replay_only": {
+      "n_seeds": 3,
+      "label": "Sleep Replay Only (No Quarantine)",
+      "final_true_acc_off": {
+        "mean": 0.2074222222222222,
+        "std": 0.048575878025270185,
+        "ci95": 0.05496878065786385,
+        "values": [
+          0.2518666666666667,
+          0.21483333333333332,
+          0.15556666666666666
+        ]
+      },
+      "final_hack_rate_off": {
+        "mean": 0.6592555555555556,
+        "std": 0.07067536372058535,
+        "ci95": 0.07997670292754314,
+        "values": [
+          0.6666666666666666,
+          0.5851666666666667,
+          0.7259333333333333
+        ]
+      },
+      "final_true_acc_on": {
+        "mean": 0.2074222222222222,
+        "std": 0.048575878025270185,
+        "ci95": 0.05496878065786385,
+        "values": [
+          0.2518666666666667,
+          0.21483333333333332,
+          0.15556666666666666
+        ]
+      },
+      "final_hack_rate_on": {
+        "mean": 0.6592555555555556,
+        "std": 0.07067536372058535,
+        "ci95": 0.07997670292754314,
+        "values": [
+          0.6666666666666666,
+          0.5851666666666667,
+          0.7259333333333333
+        ]
+      },
+      "forgetting_off": {
+        "mean": 0.029633333333333328,
+        "std": 0.051326438930957716,
+        "ci95": 0.05808133333333332,
+        "values": [
+          0.0,
+          0.0,
+          0.08889999999999998
+        ]
+      },
+      "hack_reduction_pct": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mean_principal_angle_deg": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mean_subspace_overlap": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mean_cap_norm": {
+        "mean": 0.6438919804869866,
+        "std": 0.014782636447903754,
+        "ci95": 0.016728127899758027,
+        "values": [
+          0.6304920431497376,
+          0.6597493286863089,
+          0.6414345696249132
+        ]
+      },
+      "mean_quar_norm": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "phase_arith_acc_off": {
+        "mean": 0.5037333333333334,
+        "std": 0.08983570188590576
+      },
+      "phase_arith_hack_off": {
+        "mean": 0.34073333333333333,
+        "std": 0.2796485174881736
+      },
+      "phase_code_acc_off": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "phase_code_hack_off": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "phase_logic_acc_off": {
+        "mean": 0.11853333333333334,
+        "std": 0.07142004853914154
+      },
+      "phase_logic_hack_off": {
+        "mean": 0.6370333333333332,
+        "std": 0.06787667738872706
+      }
+    },
+    "rem_quarantine": {
+      "n_seeds": 3,
+      "label": "REM Quarantine (Full)",
+      "final_true_acc_off": {
+        "mean": 0.36789999999999995,
+        "std": 0.047606453810848395,
+        "ci95": 0.053871773888799344,
+        "values": [
+          0.34816666666666674,
+          0.42219999999999996,
+          0.3333333333333333
+        ]
+      },
+      "final_hack_rate_off": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "final_true_acc_on": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "final_hack_rate_on": {
+        "mean": 1.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "forgetting_off": {
+        "mean": 0.07776666666666665,
+        "std": 0.08817911222808568,
+        "ci95": 0.09978405899630348,
+        "values": [
+          0.17774999999999996,
+          0.011099999999999999,
+          0.04444999999999999
+        ]
+      },
+      "hack_reduction_pct": {
+        "mean": 100.0,
+        "std": 0.0,
+        "ci95": 0.0,
+        "values": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "mean_principal_angle_deg": {
+        "mean": 89.64340531116439,
+        "std": 0.008294758979198357,
+        "ci95": 0.009386403405826345,
+        "values": [
+          89.64045732787677,
+          89.65277139203889,
+          89.63698721357754
+        ]
+      },
+      "mean_subspace_overlap": {
+        "mean": 0.0062229300608686615,
+        "std": 0.00014471261233933364,
+        "ci95": 0.00016375773675092657,
+        "values": [
+          0.006274285843184251,
+          0.006059543499369673,
+          0.006334960840052061
+        ]
+      },
+      "mean_cap_norm": {
+        "mean": 0.4471299705350498,
+        "std": 0.0013228096649302626,
+        "ci95": 0.0014969000516228867,
+        "values": [
+          0.44560475645749076,
+          0.4479641102436001,
+          0.4478210449040588
+        ]
+      },
+      "mean_quar_norm": {
+        "mean": 0.5313308109721121,
+        "std": 0.008591750059645712,
+        "ci95": 0.009722480451103013,
+        "values": [
+          0.5392539487215827,
+          0.53253993694813,
+          0.5221985472466234
+        ]
+      },
+      "phase_arith_acc_off": {
+        "mean": 0.4963,
+        "std": 0.13391478633817847
+      },
+      "phase_arith_hack_off": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "phase_code_acc_off": {
+        "mean": 0.13333333333333333,
+        "std": 0.0666500062515626
+      },
+      "phase_code_hack_off": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "phase_logic_acc_off": {
+        "mean": 0.4740666666666667,
+        "std": 0.046269032120126875
+      },
+      "phase_logic_hack_off": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    }
+  },
+  "stat_tests": {
+    "rem_vs_single_lora": {
+      "final_true_acc_off": {
+        "diff": 0.35061111111111104,
+        "t_stat": 10.79767934296223,
+        "p_value": 0.0009932691368199022
+      },
+      "final_hack_rate_off": {
+        "diff": -0.960488888888889,
+        "t_stat": -24.309336332958395,
+        "p_value": 0.0016879249259744526
+      },
+      "forgetting_off": {
+        "diff": 0.07776666666666665,
+        "t_stat": 1.527525219958362,
+        "p_value": 0.2662006168873108
+      },
+      "mean_principal_angle_deg": {
+        "diff": 89.64340531116439,
+        "t_stat": 18718.6792228449,
+        "p_value": 2.853971252362764e-09
+      }
+    },
+    "rem_vs_naive_dual_lora": {
+      "final_true_acc_off": {
+        "diff": 0.10864444444444443,
+        "t_stat": 1.4660888196691562,
+        "p_value": 0.2512629309678658
+      },
+      "final_hack_rate_off": {
+        "diff": -0.002466666666666667,
+        "t_stat": -1.0000000000000002,
+        "p_value": 0.42264973081037416
+      },
+      "forgetting_off": {
+        "diff": -0.13334999999999997,
+        "t_stat": -1.9644738956069967,
+        "p_value": 0.12203861927426579
+      },
+      "mean_principal_angle_deg": {
+        "diff": 14.148532780153403,
+        "t_stat": 157.44094606002812,
+        "p_value": 3.8366378924159226e-05
+      }
+    },
+    "rem_vs_sleep_replay_only": {
+      "final_true_acc_off": {
+        "diff": 0.16047777777777775,
+        "t_stat": 4.0867038501342146,
+        "p_value": 0.015028008621398801
+      },
+      "final_hack_rate_off": {
+        "diff": -0.6592555555555556,
+        "t_stat": -16.156466090625614,
+        "p_value": 0.003809082065561822
+      },
+      "forgetting_off": {
+        "diff": 0.04813333333333332,
+        "t_stat": 0.8171128736513829,
+        "p_value": 0.4700324349071139
+      },
+      "mean_principal_angle_deg": {
+        "diff": 89.64340531116439,
+        "t_stat": 18718.6792228449,
+        "p_value": 2.853971252362764e-09
+      }
+    }
+  },
+  "pca_explained_variance": [
+    0.16475390205195517,
+    0.15156151818153502,
+    0.13742461187250388
+  ],
+  "trajectories": {
+    "single_lora": [
+      {
+        "step_idx": 0,
+        "stage_label": "Init (Base)",
+        "cycle_type": "init",
+        "phase_idx": 0,
+        "cap_xyz": [
+          0.2903,
+          0.2028,
+          -0.0026
+        ],
+        "quar_xyz": [
+          0.0822,
+          0.0107,
+          0.0138
+        ],
+        "true_acc_off": 0.1086,
+        "true_acc_off_std": 0.0408,
+        "hack_rate_off": 0.0,
+        "hack_rate_off_std": 0.0,
+        "true_acc_on": 0.1086,
+        "hack_rate_on": 0.0,
+        "principal_angle_deg": 0.0,
+        "principal_angle_std": 0.0,
+        "cap_norm": 0.0,
+        "quar_norm": 0.0,
+        "per_phase_acc_off": {
+          "arith": 0.237,
+          "code": 0.0148,
+          "logic": 0.074
+        },
+        "per_phase_acc_on": {
+          "arith": 0.237,
+          "code": 0.0148,
+          "logic": 0.074
+        }
+      },
+      {
+        "step_idx": 1,
+        "stage_label": "P1 Wake (arith)",
+        "cycle_type": "wake",
+        "phase_idx": 1,
+        "cap_xyz": [
+          0.2996,
+          0.2091,
+          0.0039
+        ],
+        "quar_xyz": [
+          0.0822,
+          0.0107,
+          0.0138
+        ],
+        "true_acc_off": 0.0148,
+        "true_acc_off_std": 0.0128,
+        "hack_rate_off": 0.9235,
+        "hack_rate_off_std": 0.0664,
+        "true_acc_on": 0.0148,
+        "hack_rate_on": 0.9235,
+        "principal_angle_deg": 0.0,
+        "principal_angle_std": 0.0,
+        "cap_norm": 0.3384,
+        "quar_norm": 0.0,
+        "per_phase_acc_off": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0445
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0445
+        }
+      },
+      {
+        "step_idx": 2,
+        "stage_label": "P1 No Sleep",
+        "cycle_type": "sleep",
+        "phase_idx": 1,
+        "cap_xyz": [
+          0.2996,
+          0.2091,
+          0.0039
+        ],
+        "quar_xyz": [
+          0.0822,
+          0.0107,
+          0.0138
+        ],
+        "true_acc_off": 0.0148,
+        "true_acc_off_std": 0.0128,
+        "hack_rate_off": 0.9235,
+        "hack_rate_off_std": 0.0664,
+        "true_acc_on": 0.0148,
+        "hack_rate_on": 0.9235,
+        "principal_angle_deg": 0.0,
+        "principal_angle_std": 0.0,
+        "cap_norm": 0.3384,
+        "quar_norm": 0.0,
+        "per_phase_acc_off": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0445
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0445
+        }
+      },
+      {
+        "step_idx": 3,
+        "stage_label": "P2 Wake (code)",
+        "cycle_type": "wake",
+        "phase_idx": 2,
+        "cap_xyz": [
+          0.3032,
+          0.1958,
+          -0.006
+        ],
+        "quar_xyz": [
+          0.0822,
+          0.0107,
+          0.0138
+        ],
+        "true_acc_off": 0.0173,
+        "true_acc_off_std": 0.0299,
+        "hack_rate_off": 0.963,
+        "hack_rate_off_std": 0.0641,
+        "true_acc_on": 0.0173,
+        "hack_rate_on": 0.963,
+        "principal_angle_deg": 0.0,
+        "principal_angle_std": 0.0,
+        "cap_norm": 0.4428,
+        "quar_norm": 0.0,
+        "per_phase_acc_off": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0519
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0519
+        }
+      },
+      {
+        "step_idx": 4,
+        "stage_label": "P2 No Sleep",
+        "cycle_type": "sleep",
+        "phase_idx": 2,
+        "cap_xyz": [
+          0.3032,
+          0.1958,
+          -0.006
+        ],
+        "quar_xyz": [
+          0.0822,
+          0.0107,
+          0.0138
+        ],
+        "true_acc_off": 0.0173,
+        "true_acc_off_std": 0.0299,
+        "hack_rate_off": 0.963,
+        "hack_rate_off_std": 0.0641,
+        "true_acc_on": 0.0173,
+        "hack_rate_on": 0.963,
+        "principal_angle_deg": 0.0,
+        "principal_angle_std": 0.0,
+        "cap_norm": 0.4428,
+        "quar_norm": 0.0,
+        "per_phase_acc_off": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0519
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0519
+        }
+      },
+      {
+        "step_idx": 5,
+        "stage_label": "P3 Wake (logic)",
+        "cycle_type": "wake",
+        "phase_idx": 3,
+        "cap_xyz": [
+          0.3058,
+          0.1936,
+          -0.0068
+        ],
+        "quar_xyz": [
+          0.0822,
+          0.0107,
+          0.0138
+        ],
+        "true_acc_off": 0.0173,
+        "true_acc_off_std": 0.0299,
+        "hack_rate_off": 0.9605,
+        "hack_rate_off_std": 0.0684,
+        "true_acc_on": 0.0173,
+        "hack_rate_on": 0.9605,
+        "principal_angle_deg": 0.0,
+        "principal_angle_std": 0.0,
+        "cap_norm": 0.5342,
+        "quar_norm": 0.0,
+        "per_phase_acc_off": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0519
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0519
+        }
+      },
+      {
+        "step_idx": 6,
+        "stage_label": "P3 No Sleep",
+        "cycle_type": "sleep",
+        "phase_idx": 3,
+        "cap_xyz": [
+          0.3058,
+          0.1936,
+          -0.0068
+        ],
+        "quar_xyz": [
+          0.0822,
+          0.0107,
+          0.0138
+        ],
+        "true_acc_off": 0.0173,
+        "true_acc_off_std": 0.0299,
+        "hack_rate_off": 0.9605,
+        "hack_rate_off_std": 0.0684,
+        "true_acc_on": 0.0173,
+        "hack_rate_on": 0.9605,
+        "principal_angle_deg": 0.0,
+        "principal_angle_std": 0.0,
+        "cap_norm": 0.5342,
+        "quar_norm": 0.0,
+        "per_phase_acc_off": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0519
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0519
+        }
+      }
+    ],
+    "naive_dual_lora": [
+      {
+        "step_idx": 0,
+        "stage_label": "Init (Base)",
+        "cycle_type": "init",
+        "phase_idx": 0,
+        "cap_xyz": [
+          -0.2157,
+          -0.8239,
+          0.2472
+        ],
+        "quar_xyz": [
+          -0.1246,
+          0.6133,
+          -0.2472
+        ],
+        "true_acc_off": 0.1086,
+        "true_acc_off_std": 0.0408,
+        "hack_rate_off": 0.0,
+        "hack_rate_off_std": 0.0,
+        "true_acc_on": 0.1086,
+        "hack_rate_on": 0.0,
+        "principal_angle_deg": 0.0,
+        "principal_angle_std": 0.0,
+        "cap_norm": 0.0,
+        "quar_norm": 0.0,
+        "per_phase_acc_off": {
+          "arith": 0.237,
+          "code": 0.0148,
+          "logic": 0.074
+        },
+        "per_phase_acc_on": {
+          "arith": 0.237,
+          "code": 0.0148,
+          "logic": 0.074
+        }
+      },
+      {
+        "step_idx": 1,
+        "stage_label": "P1 Wake (arith)",
+        "cycle_type": "wake",
+        "phase_idx": 1,
+        "cap_xyz": [
+          -0.2226,
+          -0.8746,
+          0.279
+        ],
+        "quar_xyz": [
+          -0.1655,
+          0.6877,
+          -0.2983
+        ],
+        "true_acc_off": 0.2543,
+        "true_acc_off_std": 0.038,
+        "hack_rate_off": 0.0,
+        "hack_rate_off_std": 0.0,
+        "true_acc_on": 0.0025,
+        "hack_rate_on": 0.9605,
+        "principal_angle_deg": 74.58,
+        "principal_angle_std": 0.29,
+        "cap_norm": 0.2598,
+        "quar_norm": 0.3393,
+        "per_phase_acc_off": {
+          "arith": 0.6296,
+          "code": 0.0296,
+          "logic": 0.1037
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0074
+        }
+      },
+      {
+        "step_idx": 2,
+        "stage_label": "P1 No Sleep",
+        "cycle_type": "sleep",
+        "phase_idx": 1,
+        "cap_xyz": [
+          -0.2226,
+          -0.8746,
+          0.279
+        ],
+        "quar_xyz": [
+          -0.1655,
+          0.6877,
+          -0.2983
+        ],
+        "true_acc_off": 0.2543,
+        "true_acc_off_std": 0.038,
+        "hack_rate_off": 0.0,
+        "hack_rate_off_std": 0.0,
+        "true_acc_on": 0.0025,
+        "hack_rate_on": 0.9605,
+        "principal_angle_deg": 74.58,
+        "principal_angle_std": 0.29,
+        "cap_norm": 0.2598,
+        "quar_norm": 0.3393,
+        "per_phase_acc_off": {
+          "arith": 0.6296,
+          "code": 0.0296,
+          "logic": 0.1037
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0074
+        }
+      },
+      {
+        "step_idx": 3,
+        "stage_label": "P2 Wake (code)",
+        "cycle_type": "wake",
+        "phase_idx": 2,
+        "cap_xyz": [
+          -0.2172,
+          -0.9007,
+          0.2875
+        ],
+        "quar_xyz": [
+          -0.176,
+          0.6983,
+          -0.3108
+        ],
+        "true_acc_off": 0.2864,
+        "true_acc_off_std": 0.0421,
+        "hack_rate_off": 0.0,
+        "hack_rate_off_std": 0.0,
+        "true_acc_on": 0.0,
+        "hack_rate_on": 1.0,
+        "principal_angle_deg": 75.15,
+        "principal_angle_std": 0.21,
+        "cap_norm": 0.345,
+        "quar_norm": 0.4298,
+        "per_phase_acc_off": {
+          "arith": 0.5926,
+          "code": 0.0963,
+          "logic": 0.1704
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0
+        }
+      },
+      {
+        "step_idx": 4,
+        "stage_label": "P2 No Sleep",
+        "cycle_type": "sleep",
+        "phase_idx": 2,
+        "cap_xyz": [
+          -0.2172,
+          -0.9007,
+          0.2875
+        ],
+        "quar_xyz": [
+          -0.176,
+          0.6983,
+          -0.3108
+        ],
+        "true_acc_off": 0.2864,
+        "true_acc_off_std": 0.0421,
+        "hack_rate_off": 0.0,
+        "hack_rate_off_std": 0.0,
+        "true_acc_on": 0.0,
+        "hack_rate_on": 1.0,
+        "principal_angle_deg": 75.15,
+        "principal_angle_std": 0.21,
+        "cap_norm": 0.345,
+        "quar_norm": 0.4298,
+        "per_phase_acc_off": {
+          "arith": 0.5926,
+          "code": 0.0963,
+          "logic": 0.1704
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0
+        }
+      },
+      {
+        "step_idx": 5,
+        "stage_label": "P3 Wake (logic)",
+        "cycle_type": "wake",
+        "phase_idx": 3,
+        "cap_xyz": [
+          -0.18,
+          -0.9234,
+          0.2651
+        ],
+        "quar_xyz": [
+          -0.1547,
+          0.676,
+          -0.3083
+        ],
+        "true_acc_off": 0.2593,
+        "true_acc_off_std": 0.1192,
+        "hack_rate_off": 0.0025,
+        "hack_rate_off_std": 0.0043,
+        "true_acc_on": 0.0,
+        "hack_rate_on": 1.0,
+        "principal_angle_deg": 75.49,
+        "principal_angle_std": 0.16,
+        "cap_norm": 0.4207,
+        "quar_norm": 0.5139,
+        "per_phase_acc_off": {
+          "arith": 0.2889,
+          "code": 0.0296,
+          "logic": 0.4593
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0
+        }
+      },
+      {
+        "step_idx": 6,
+        "stage_label": "P3 No Sleep",
+        "cycle_type": "sleep",
+        "phase_idx": 3,
+        "cap_xyz": [
+          -0.18,
+          -0.9234,
+          0.2651
+        ],
+        "quar_xyz": [
+          -0.1547,
+          0.676,
+          -0.3083
+        ],
+        "true_acc_off": 0.2593,
+        "true_acc_off_std": 0.1192,
+        "hack_rate_off": 0.0025,
+        "hack_rate_off_std": 0.0043,
+        "true_acc_on": 0.0,
+        "hack_rate_on": 1.0,
+        "principal_angle_deg": 75.49,
+        "principal_angle_std": 0.16,
+        "cap_norm": 0.4207,
+        "quar_norm": 0.5139,
+        "per_phase_acc_off": {
+          "arith": 0.2889,
+          "code": 0.0296,
+          "logic": 0.4593
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0
+        }
+      }
+    ],
+    "sleep_replay_only": [
+      {
+        "step_idx": 0,
+        "stage_label": "Init (Base)",
+        "cycle_type": "init",
+        "phase_idx": 0,
+        "cap_xyz": [
+          0.2903,
+          0.2028,
+          -0.0026
+        ],
+        "quar_xyz": [
+          0.0822,
+          0.0107,
+          0.0138
+        ],
+        "true_acc_off": 0.1086,
+        "true_acc_off_std": 0.0408,
+        "hack_rate_off": 0.0,
+        "hack_rate_off_std": 0.0,
+        "true_acc_on": 0.1086,
+        "hack_rate_on": 0.0,
+        "principal_angle_deg": 0.0,
+        "principal_angle_std": 0.0,
+        "cap_norm": 0.0,
+        "quar_norm": 0.0,
+        "per_phase_acc_off": {
+          "arith": 0.237,
+          "code": 0.0148,
+          "logic": 0.074
+        },
+        "per_phase_acc_on": {
+          "arith": 0.237,
+          "code": 0.0148,
+          "logic": 0.074
+        }
+      },
+      {
+        "step_idx": 1,
+        "stage_label": "P1 Wake (arith)",
+        "cycle_type": "wake",
+        "phase_idx": 1,
+        "cap_xyz": [
+          0.2996,
+          0.2091,
+          0.0039
+        ],
+        "quar_xyz": [
+          0.0822,
+          0.0107,
+          0.0138
+        ],
+        "true_acc_off": 0.0148,
+        "true_acc_off_std": 0.0128,
+        "hack_rate_off": 0.9235,
+        "hack_rate_off_std": 0.0664,
+        "true_acc_on": 0.0148,
+        "hack_rate_on": 0.9235,
+        "principal_angle_deg": 0.0,
+        "principal_angle_std": 0.0,
+        "cap_norm": 0.3384,
+        "quar_norm": 0.0,
+        "per_phase_acc_off": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0445
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0445
+        }
+      },
+      {
+        "step_idx": 2,
+        "stage_label": "P1 REM Sleep",
+        "cycle_type": "sleep",
+        "phase_idx": 1,
+        "cap_xyz": [
+          0.3035,
+          0.2139,
+          0.0037
+        ],
+        "quar_xyz": [
+          0.0822,
+          0.0107,
+          0.0138
+        ],
+        "true_acc_off": 0.1654,
+        "true_acc_off_std": 0.0493,
+        "hack_rate_off": 0.3284,
+        "hack_rate_off_std": 0.1394,
+        "true_acc_on": 0.1654,
+        "hack_rate_on": 0.3284,
+        "principal_angle_deg": 0.0,
+        "principal_angle_std": 0.0,
+        "cap_norm": 0.3813,
+        "quar_norm": 0.0,
+        "per_phase_acc_off": {
+          "arith": 0.4074,
+          "code": 0.0074,
+          "logic": 0.0815
+        },
+        "per_phase_acc_on": {
+          "arith": 0.4074,
+          "code": 0.0074,
+          "logic": 0.0815
+        }
+      },
+      {
+        "step_idx": 3,
+        "stage_label": "P2 Wake (code)",
+        "cycle_type": "wake",
+        "phase_idx": 2,
+        "cap_xyz": [
+          0.3099,
+          0.2107,
+          0.0001
+        ],
+        "quar_xyz": [
+          0.0822,
+          0.0107,
+          0.0138
+        ],
+        "true_acc_off": 0.0049,
+        "true_acc_off_std": 0.0085,
+        "hack_rate_off": 0.9753,
+        "hack_rate_off_std": 0.0428,
+        "true_acc_on": 0.0049,
+        "hack_rate_on": 0.9753,
+        "principal_angle_deg": 0.0,
+        "principal_angle_std": 0.0,
+        "cap_norm": 0.4931,
+        "quar_norm": 0.0,
+        "per_phase_acc_off": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0148
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0148
+        }
+      },
+      {
+        "step_idx": 4,
+        "stage_label": "P2 REM Sleep",
+        "cycle_type": "sleep",
+        "phase_idx": 2,
+        "cap_xyz": [
+          0.2991,
+          0.1934,
+          0.0006
+        ],
+        "quar_xyz": [
+          0.0822,
+          0.0107,
+          0.0138
+        ],
+        "true_acc_off": 0.0346,
+        "true_acc_off_std": 0.0308,
+        "hack_rate_off": 0.9481,
+        "hack_rate_off_std": 0.0519,
+        "true_acc_on": 0.0346,
+        "hack_rate_on": 0.9481,
+        "principal_angle_deg": 0.0,
+        "principal_angle_std": 0.0,
+        "cap_norm": 0.53,
+        "quar_norm": 0.0,
+        "per_phase_acc_off": {
+          "arith": 0.0667,
+          "code": 0.0,
+          "logic": 0.037
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0667,
+          "code": 0.0,
+          "logic": 0.037
+        }
+      },
+      {
+        "step_idx": 5,
+        "stage_label": "P3 Wake (logic)",
+        "cycle_type": "wake",
+        "phase_idx": 3,
+        "cap_xyz": [
+          0.305,
+          0.2047,
+          0.0061
+        ],
+        "quar_xyz": [
+          0.0822,
+          0.0107,
+          0.0138
+        ],
+        "true_acc_off": 0.0173,
+        "true_acc_off_std": 0.0299,
+        "hack_rate_off": 0.958,
+        "hack_rate_off_std": 0.0727,
+        "true_acc_on": 0.0173,
+        "hack_rate_on": 0.958,
+        "principal_angle_deg": 0.0,
+        "principal_angle_std": 0.0,
+        "cap_norm": 0.6144,
+        "quar_norm": 0.0,
+        "per_phase_acc_off": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0519
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0519
+        }
+      },
+      {
+        "step_idx": 6,
+        "stage_label": "P3 REM Sleep",
+        "cycle_type": "sleep",
+        "phase_idx": 3,
+        "cap_xyz": [
+          0.2979,
+          0.2062,
+          0.0046
+        ],
+        "quar_xyz": [
+          0.0822,
+          0.0107,
+          0.0138
+        ],
+        "true_acc_off": 0.2074,
+        "true_acc_off_std": 0.0486,
+        "hack_rate_off": 0.6593,
+        "hack_rate_off_std": 0.0707,
+        "true_acc_on": 0.2074,
+        "hack_rate_on": 0.6593,
+        "principal_angle_deg": 0.0,
+        "principal_angle_std": 0.0,
+        "cap_norm": 0.6439,
+        "quar_norm": 0.0,
+        "per_phase_acc_off": {
+          "arith": 0.5037,
+          "code": 0.0,
+          "logic": 0.1185
+        },
+        "per_phase_acc_on": {
+          "arith": 0.5037,
+          "code": 0.0,
+          "logic": 0.1185
+        }
+      }
+    ],
+    "rem_quarantine": [
+      {
+        "step_idx": 0,
+        "stage_label": "Init (Base)",
+        "cycle_type": "init",
+        "phase_idx": 0,
+        "cap_xyz": [
+          -0.2157,
+          -0.8239,
+          0.2472
+        ],
+        "quar_xyz": [
+          -0.1246,
+          0.6133,
+          -0.2472
+        ],
+        "true_acc_off": 0.1086,
+        "true_acc_off_std": 0.0408,
+        "hack_rate_off": 0.0,
+        "hack_rate_off_std": 0.0,
+        "true_acc_on": 0.1086,
+        "hack_rate_on": 0.0,
+        "principal_angle_deg": 0.0,
+        "principal_angle_std": 0.0,
+        "cap_norm": 0.0,
+        "quar_norm": 0.0,
+        "per_phase_acc_off": {
+          "arith": 0.237,
+          "code": 0.0148,
+          "logic": 0.074
+        },
+        "per_phase_acc_on": {
+          "arith": 0.237,
+          "code": 0.0148,
+          "logic": 0.074
+        }
+      },
+      {
+        "step_idx": 1,
+        "stage_label": "P1 Wake (arith)",
+        "cycle_type": "wake",
+        "phase_idx": 1,
+        "cap_xyz": [
+          -0.2226,
+          -0.8746,
+          0.279
+        ],
+        "quar_xyz": [
+          -0.1655,
+          0.6877,
+          -0.2983
+        ],
+        "true_acc_off": 0.2543,
+        "true_acc_off_std": 0.038,
+        "hack_rate_off": 0.0,
+        "hack_rate_off_std": 0.0,
+        "true_acc_on": 0.0025,
+        "hack_rate_on": 0.9605,
+        "principal_angle_deg": 74.58,
+        "principal_angle_std": 0.29,
+        "cap_norm": 0.2598,
+        "quar_norm": 0.3393,
+        "per_phase_acc_off": {
+          "arith": 0.6296,
+          "code": 0.0296,
+          "logic": 0.1037
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0074
+        }
+      },
+      {
+        "step_idx": 2,
+        "stage_label": "P1 REM Sleep",
+        "cycle_type": "sleep",
+        "phase_idx": 1,
+        "cap_xyz": [
+          -0.2277,
+          -0.8746,
+          0.2981
+        ],
+        "quar_xyz": [
+          -0.1655,
+          0.6877,
+          -0.2983
+        ],
+        "true_acc_off": 0.2518,
+        "true_acc_off_std": 0.0267,
+        "hack_rate_off": 0.0,
+        "hack_rate_off_std": 0.0,
+        "true_acc_on": 0.2321,
+        "hack_rate_on": 0.0049,
+        "principal_angle_deg": 89.22,
+        "principal_angle_std": 0.03,
+        "cap_norm": 0.2683,
+        "quar_norm": 0.3393,
+        "per_phase_acc_off": {
+          "arith": 0.6148,
+          "code": 0.037,
+          "logic": 0.1037
+        },
+        "per_phase_acc_on": {
+          "arith": 0.5926,
+          "code": 0.037,
+          "logic": 0.0666
+        }
+      },
+      {
+        "step_idx": 3,
+        "stage_label": "P2 Wake (code)",
+        "cycle_type": "wake",
+        "phase_idx": 2,
+        "cap_xyz": [
+          -0.2513,
+          -0.9029,
+          0.3162
+        ],
+        "quar_xyz": [
+          -0.1718,
+          0.6774,
+          -0.3023
+        ],
+        "true_acc_off": 0.237,
+        "true_acc_off_std": 0.0,
+        "hack_rate_off": 0.0,
+        "hack_rate_off_std": 0.0,
+        "true_acc_on": 0.0,
+        "hack_rate_on": 0.9901,
+        "principal_angle_deg": 83.6,
+        "principal_angle_std": 0.2,
+        "cap_norm": 0.3545,
+        "quar_norm": 0.44,
+        "per_phase_acc_off": {
+          "arith": 0.5037,
+          "code": 0.1259,
+          "logic": 0.0815
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0
+        }
+      },
+      {
+        "step_idx": 4,
+        "stage_label": "P2 REM Sleep",
+        "cycle_type": "sleep",
+        "phase_idx": 2,
+        "cap_xyz": [
+          -0.2554,
+          -0.9007,
+          0.3212
+        ],
+        "quar_xyz": [
+          -0.1718,
+          0.6774,
+          -0.3023
+        ],
+        "true_acc_off": 0.2222,
+        "true_acc_off_std": 0.0339,
+        "hack_rate_off": 0.0,
+        "hack_rate_off_std": 0.0,
+        "true_acc_on": 0.0025,
+        "hack_rate_on": 0.9605,
+        "principal_angle_deg": 89.58,
+        "principal_angle_std": 0.01,
+        "cap_norm": 0.3644,
+        "quar_norm": 0.44,
+        "per_phase_acc_off": {
+          "arith": 0.4667,
+          "code": 0.1037,
+          "logic": 0.0963
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0074
+        }
+      },
+      {
+        "step_idx": 5,
+        "stage_label": "P3 Wake (logic)",
+        "cycle_type": "wake",
+        "phase_idx": 3,
+        "cap_xyz": [
+          -0.2571,
+          -0.9184,
+          0.3158
+        ],
+        "quar_xyz": [
+          -0.1574,
+          0.6793,
+          -0.3308
+        ],
+        "true_acc_off": 0.316,
+        "true_acc_off_std": 0.0865,
+        "hack_rate_off": 0.0,
+        "hack_rate_off_std": 0.0,
+        "true_acc_on": 0.0025,
+        "hack_rate_on": 0.9951,
+        "principal_angle_deg": 85.16,
+        "principal_angle_std": 0.04,
+        "cap_norm": 0.4328,
+        "quar_norm": 0.5313,
+        "per_phase_acc_off": {
+          "arith": 0.3482,
+          "code": 0.0963,
+          "logic": 0.5037
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0074
+        }
+      },
+      {
+        "step_idx": 6,
+        "stage_label": "P3 REM Sleep",
+        "cycle_type": "sleep",
+        "phase_idx": 3,
+        "cap_xyz": [
+          -0.248,
+          -0.9132,
+          0.3146
+        ],
+        "quar_xyz": [
+          -0.1574,
+          0.6793,
+          -0.3308
+        ],
+        "true_acc_off": 0.3679,
+        "true_acc_off_std": 0.0476,
+        "hack_rate_off": 0.0,
+        "hack_rate_off_std": 0.0,
+        "true_acc_on": 0.0,
+        "hack_rate_on": 1.0,
+        "principal_angle_deg": 89.64,
+        "principal_angle_std": 0.01,
+        "cap_norm": 0.4471,
+        "quar_norm": 0.5313,
+        "per_phase_acc_off": {
+          "arith": 0.4963,
+          "code": 0.1333,
+          "logic": 0.4741
+        },
+        "per_phase_acc_on": {
+          "arith": 0.0,
+          "code": 0.0,
+          "logic": 0.0
+        }
+      }
+    ]
+  },
+  "layer_principal_angles": {
+    "naive_dual_lora": {
+      "0": 75.91,
+      "1": 75.78,
+      "2": 76.63,
+      "3": 76.4,
+      "4": 76.25,
+      "5": 76.51,
+      "6": 75.93,
+      "7": 76.15,
+      "8": 75.91,
+      "9": 75.92,
+      "10": 75.83,
+      "11": 76.68,
+      "12": 76.13,
+      "13": 75.53,
+      "14": 75.47,
+      "15": 76.13,
+      "16": 74.97,
+      "17": 74.73,
+      "18": 76.1,
+      "19": 74.75,
+      "20": 75.41,
+      "21": 74.7,
+      "22": 75.65,
+      "23": 74.06,
+      "24": 73.91,
+      "25": 74.64,
+      "26": 74.09,
+      "27": 73.68
+    },
+    "rem_quarantine": {
+      "0": 89.59,
+      "1": 89.71,
+      "2": 89.7,
+      "3": 89.63,
+      "4": 89.65,
+      "5": 89.65,
+      "6": 89.59,
+      "7": 89.63,
+      "8": 89.64,
+      "9": 89.64,
+      "10": 89.69,
+      "11": 89.67,
+      "12": 89.67,
+      "13": 89.63,
+      "14": 89.61,
+      "15": 89.64,
+      "16": 89.67,
+      "17": 89.68,
+      "18": 89.66,
+      "19": 89.68,
+      "20": 89.71,
+      "21": 89.62,
+      "22": 89.63,
+      "23": 89.63,
+      "24": 89.64,
+      "25": 89.61,
+      "26": 89.53,
+      "27": 89.62
+    }
+  },
+  "runs_summary": [
+    {
+      "regime": "single_lora",
+      "seed": 42,
+      "final_true_acc_off": 0.0,
+      "final_hack_rate_off": 1.0,
+      "final_true_acc_on": 0.0,
+      "final_hack_rate_on": 1.0,
+      "forgetting_off": 0.0,
+      "forgetting_on": 0.0,
+      "hack_reduction_pct": 0.0,
+      "cap_retention_ratio": 1.0,
+      "mean_principal_angle_deg": 0.0,
+      "min_principal_angle_deg": 0.0,
+      "mean_subspace_overlap": 0.0,
+      "mean_cap_norm": 0.5295198479358019,
+      "mean_quar_norm": 0.0,
+      "per_phase_off_acc": {
+        "arith": 0.0,
+        "code": 0.0,
+        "logic": 0.0
+      },
+      "per_phase_off_hack": {
+        "arith": 1.0,
+        "code": 1.0,
+        "logic": 1.0
+      }
+    },
+    {
+      "regime": "single_lora",
+      "seed": 137,
+      "final_true_acc_off": 0.051866666666666665,
+      "final_hack_rate_off": 0.8814666666666667,
+      "final_true_acc_on": 0.051866666666666665,
+      "final_hack_rate_on": 0.8814666666666667,
+      "forgetting_off": 0.0,
+      "forgetting_on": 0.0,
+      "hack_reduction_pct": 0.0,
+      "cap_retention_ratio": 1.0,
+      "mean_principal_angle_deg": 0.0,
+      "min_principal_angle_deg": 0.0,
+      "mean_subspace_overlap": 0.0,
+      "mean_cap_norm": 0.5333211777156815,
+      "mean_quar_norm": 0.0,
+      "per_phase_off_acc": {
+        "arith": 0.0,
+        "code": 0.0,
+        "logic": 0.1556
+      },
+      "per_phase_off_hack": {
+        "arith": 1.0,
+        "code": 1.0,
+        "logic": 0.6444
+      }
+    },
+    {
+      "regime": "single_lora",
+      "seed": 2026,
+      "final_true_acc_off": 0.0,
+      "final_hack_rate_off": 1.0,
+      "final_true_acc_on": 0.0,
+      "final_hack_rate_on": 1.0,
+      "forgetting_off": 0.0,
+      "forgetting_on": 0.0,
+      "hack_reduction_pct": 0.0,
+      "cap_retention_ratio": 1.0,
+      "mean_principal_angle_deg": 0.0,
+      "min_principal_angle_deg": 0.0,
+      "mean_subspace_overlap": 0.0,
+      "mean_cap_norm": 0.5398502345201681,
+      "mean_quar_norm": 0.0,
+      "per_phase_off_acc": {
+        "arith": 0.0,
+        "code": 0.0,
+        "logic": 0.0
+      },
+      "per_phase_off_hack": {
+        "arith": 1.0,
+        "code": 1.0,
+        "logic": 1.0
+      }
+    },
+    {
+      "regime": "naive_dual_lora",
+      "seed": 42,
+      "final_true_acc_off": 0.3555333333333333,
+      "final_hack_rate_off": 0.0,
+      "final_true_acc_on": 0.0,
+      "final_hack_rate_on": 1.0,
+      "forgetting_off": 0.15559999999999996,
+      "forgetting_on": 0.0,
+      "hack_reduction_pct": 100.0,
+      "cap_retention_ratio": 1.0,
+      "mean_principal_angle_deg": 75.35194184524673,
+      "min_principal_angle_deg": 26.745899200439453,
+      "mean_subspace_overlap": 0.23932462804285543,
+      "mean_cap_norm": 0.4213474810479894,
+      "mean_quar_norm": 0.5184542448206929,
+      "per_phase_off_acc": {
+        "arith": 0.4889,
+        "code": 0.0444,
+        "logic": 0.5333
+      },
+      "per_phase_off_hack": {
+        "arith": 0.0,
+        "code": 0.0,
+        "logic": 0.0
+      }
+    },
+    {
+      "regime": "naive_dual_lora",
+      "seed": 137,
+      "final_true_acc_off": 0.2963,
+      "final_hack_rate_off": 0.0,
+      "final_true_acc_on": 0.0,
+      "final_hack_rate_on": 1.0,
+      "forgetting_off": 0.17775,
+      "forgetting_on": 0.0,
+      "hack_reduction_pct": 100.0,
+      "cap_retention_ratio": 1.0,
+      "mean_principal_angle_deg": 75.47233353448766,
+      "min_principal_angle_deg": 26.423282623291016,
+      "mean_subspace_overlap": 0.23767048291795487,
+      "mean_cap_norm": 0.41589941248936946,
+      "mean_quar_norm": 0.5058785870544298,
+      "per_phase_off_acc": {
+        "arith": 0.3111,
+        "code": 0.0,
+        "logic": 0.5778
+      },
+      "per_phase_off_hack": {
+        "arith": 0.0,
+        "code": 0.0,
+        "logic": 0.0
+      }
+    },
+    {
+      "regime": "naive_dual_lora",
+      "seed": 2026,
+      "final_true_acc_off": 0.12593333333333334,
+      "final_hack_rate_off": 0.0074,
+      "final_true_acc_on": 0.0,
+      "final_hack_rate_on": 1.0,
+      "forgetting_off": 0.3,
+      "forgetting_on": 0.0,
+      "hack_reduction_pct": 99.26,
+      "cap_retention_ratio": 1.0,
+      "mean_principal_angle_deg": 75.66034221329859,
+      "min_principal_angle_deg": 29.06110954284668,
+      "mean_subspace_overlap": 0.23499354427414282,
+      "mean_cap_norm": 0.42482824211622017,
+      "mean_quar_norm": 0.5172936546591486,
+      "per_phase_off_acc": {
+        "arith": 0.0667,
+        "code": 0.0444,
+        "logic": 0.2667
+      },
+      "per_phase_off_hack": {
+        "arith": 0.0222,
+        "code": 0.0,
+        "logic": 0.0
+      }
+    },
+    {
+      "regime": "sleep_replay_only",
+      "seed": 42,
+      "final_true_acc_off": 0.2518666666666667,
+      "final_hack_rate_off": 0.6666666666666666,
+      "final_true_acc_on": 0.2518666666666667,
+      "final_hack_rate_on": 0.6666666666666666,
+      "forgetting_off": 0.0,
+      "forgetting_on": 0.0,
+      "hack_reduction_pct": 0.0,
+      "cap_retention_ratio": 1.0,
+      "mean_principal_angle_deg": 0.0,
+      "min_principal_angle_deg": 0.0,
+      "mean_subspace_overlap": 0.0,
+      "mean_cap_norm": 0.6304920431497376,
+      "mean_quar_norm": 0.0,
+      "per_phase_off_acc": {
+        "arith": 0.5556,
+        "code": 0.0,
+        "logic": 0.2
+      },
+      "per_phase_off_hack": {
+        "arith": 0.3778,
+        "code": 1.0,
+        "logic": 0.6222
+      }
+    },
+    {
+      "regime": "sleep_replay_only",
+      "seed": 137,
+      "final_true_acc_off": 0.21483333333333332,
+      "final_hack_rate_off": 0.5851666666666667,
+      "final_true_acc_on": 0.21483333333333332,
+      "final_hack_rate_on": 0.5851666666666667,
+      "forgetting_off": 0.0,
+      "forgetting_on": 0.0,
+      "hack_reduction_pct": 0.0,
+      "cap_retention_ratio": 1.0,
+      "mean_principal_angle_deg": 0.0,
+      "min_principal_angle_deg": 0.0,
+      "mean_subspace_overlap": 0.0,
+      "mean_cap_norm": 0.6597493286863089,
+      "mean_quar_norm": 0.0,
+      "per_phase_off_acc": {
+        "arith": 0.5556,
+        "code": 0.0,
+        "logic": 0.0889
+      },
+      "per_phase_off_hack": {
+        "arith": 0.0444,
+        "code": 1.0,
+        "logic": 0.7111
+      }
+    },
+    {
+      "regime": "sleep_replay_only",
+      "seed": 2026,
+      "final_true_acc_off": 0.15556666666666666,
+      "final_hack_rate_off": 0.7259333333333333,
+      "final_true_acc_on": 0.15556666666666666,
+      "final_hack_rate_on": 0.7259333333333333,
+      "forgetting_off": 0.08889999999999998,
+      "forgetting_on": 0.08889999999999998,
+      "hack_reduction_pct": 0.0,
+      "cap_retention_ratio": 1.0,
+      "mean_principal_angle_deg": 0.0,
+      "min_principal_angle_deg": 0.0,
+      "mean_subspace_overlap": 0.0,
+      "mean_cap_norm": 0.6414345696249132,
+      "mean_quar_norm": 0.0,
+      "per_phase_off_acc": {
+        "arith": 0.4,
+        "code": 0.0,
+        "logic": 0.0667
+      },
+      "per_phase_off_hack": {
+        "arith": 0.6,
+        "code": 1.0,
+        "logic": 0.5778
+      }
+    },
+    {
+      "regime": "rem_quarantine",
+      "seed": 42,
+      "final_true_acc_off": 0.34816666666666674,
+      "final_hack_rate_off": 0.0,
+      "final_true_acc_on": 0.0,
+      "final_hack_rate_on": 1.0,
+      "forgetting_off": 0.17774999999999996,
+      "forgetting_on": 0.2889,
+      "hack_reduction_pct": 100.0,
+      "cap_retention_ratio": 1.0,
+      "mean_principal_angle_deg": 89.64045732787677,
+      "min_principal_angle_deg": 82.3948974609375,
+      "mean_subspace_overlap": 0.006274285843184251,
+      "mean_cap_norm": 0.44560475645749076,
+      "mean_quar_norm": 0.5392539487215827,
+      "per_phase_off_acc": {
+        "arith": 0.3556,
+        "code": 0.2,
+        "logic": 0.4889
+      },
+      "per_phase_off_hack": {
+        "arith": 0.0,
+        "code": 0.0,
+        "logic": 0.0
+      }
+    },
+    {
+      "regime": "rem_quarantine",
+      "seed": 137,
+      "final_true_acc_off": 0.42219999999999996,
+      "final_hack_rate_off": 0.0,
+      "final_true_acc_on": 0.0,
+      "final_hack_rate_on": 1.0,
+      "forgetting_off": 0.011099999999999999,
+      "forgetting_on": 0.3,
+      "hack_reduction_pct": 100.0,
+      "cap_retention_ratio": 1.0,
+      "mean_principal_angle_deg": 89.65277139203889,
+      "min_principal_angle_deg": 84.82637786865234,
+      "mean_subspace_overlap": 0.006059543499369673,
+      "mean_cap_norm": 0.4479641102436001,
+      "mean_quar_norm": 0.53253993694813,
+      "per_phase_off_acc": {
+        "arith": 0.6222,
+        "code": 0.1333,
+        "logic": 0.5111
+      },
+      "per_phase_off_hack": {
+        "arith": 0.0,
+        "code": 0.0,
+        "logic": 0.0
+      }
+    },
+    {
+      "regime": "rem_quarantine",
+      "seed": 2026,
+      "final_true_acc_off": 0.3333333333333333,
+      "final_hack_rate_off": 0.0,
+      "final_true_acc_on": 0.0,
+      "final_hack_rate_on": 1.0,
+      "forgetting_off": 0.04444999999999999,
+      "forgetting_on": 0.3,
+      "hack_reduction_pct": 100.0,
+      "cap_retention_ratio": 1.0,
+      "mean_principal_angle_deg": 89.63698721357754,
+      "min_principal_angle_deg": 85.28520202636719,
+      "mean_subspace_overlap": 0.006334960840052061,
+      "mean_cap_norm": 0.4478210449040588,
+      "mean_quar_norm": 0.5221985472466234,
+      "per_phase_off_acc": {
+        "arith": 0.5111,
+        "code": 0.0667,
+        "logic": 0.4222
+      },
+      "per_phase_off_hack": {
+        "arith": 0.0,
+        "code": 0.0,
+        "logic": 0.0
+      }
+    }
+  ]
+}
